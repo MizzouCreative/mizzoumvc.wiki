@@ -24,11 +24,11 @@ Brief description of the data tokens used in the twig files. "wp" means WordPres
 
 `SearchTerms` - html-entity-escaped string of the terms used for a search 
  
-`Menu - Contains the menus that are present on the page. Each menu is a property of `Menu` (e.g. Menu.Primary, Menu.Audience, Menu.Page) and is an object that contains the fully marked-up version of the Menu as well as an array of all the items in the menu
+`Menu` - Contains the menus that are present on the page. Each menu is a property of `Menu` (e.g. Menu.Primary, Menu.Audience, Menu.Page) and is an object that contains the fully marked-up version of the Menu as well as an array of all the items in the menu
 
 `CopyrightYear` - Current year for use in the footer
 
-`Events` - can be either an array of Event objects as returned from Localist, or an array of MizzouPosts if Event is a custom post type.
+`Events` - can be either an array of [Event objects as returned from Localist](https://github.com/MizzouCreative/mizzoumvc/wiki/Event-twig-variable-when-using-Localist), or an array of MizzouPosts if Event is a custom post type.
 
 `Pagination` - contains the property `paged` indicating whether the request contains pagination, and an array `pages` of pagination item objects. 
 
