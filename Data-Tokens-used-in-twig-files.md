@@ -1,6 +1,6 @@
 Brief description of the data tokens used in the twig files. "wp" means WordPress.
 
-`Site` - contains Site-level data. See [this documentation](https://bitbucket.org/muwebcom/wordpress-mvc/wiki/Site) for a list of public properties that are set.  Can also contain theme-specific settings (e.g. Search). 
+`Site` - contains Site-level data. See [this documentation](../Site) for a list of public properties that are set.  Can also contain theme-specific settings (e.g. Search). 
 
 `Posts` - contains an array of MizzouPost objects. Similar to wp's get_posts(), or [WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query)->posts. 
 
