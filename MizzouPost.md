@@ -1,5 +1,7 @@
 Note that "post" as written below refer to a "post", a "page" or a custom post type equally.
 
+In a view (.twig) you'll most likely access a MizzouPost object as the token `Post` or `MainPost`.  This is the default from the framework but _can_ be overridden changed by any downstream controllers (parent/child themes). In addition, when dealing with custom post types (CPT), it's entirely possible the controller will name those tokens after the CPT (e.g. Person, Book, Report, etc.).  However, every CPT based off of MizzouPost should contain these same properties.
+
 Contains all of the [public properties from the WP_Post object](https://codex.wordpress.org/Class_Reference/WP_Post#Member_Variables_of_WP_Post) (with the exception of `post_name`) reformatted as follows:
 * author - the post author's user ID (numeric string)
 * ~post_name~ - the post's slug. We've removed it and instead use the property `slug`
