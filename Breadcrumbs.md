@@ -1,5 +1,5 @@
 ## Description
-If breadcrumbs have been enabled (via either the theme setting `include_breadcrumbs` or enabled via a controller, the token `Breadcrumbs` will be available in your view. `Breadcrumbs` contains one public property `crumbs` which is an array of `Crumb` objects corresponding to the ancestors of the current item, ordered furthest to closest, including a `Crumb` object for the current item with an empty `URL`. 
+If breadcrumbs have been enabled (via either the theme setting `include_breadcrumbs` or enabled via a controller) the token `Breadcrumbs` will be available in your view. `Breadcrumbs` contains one public property `crumbs` which is an array of `Crumb` objects corresponding to the ancestors of the current item, ordered furthest to closest, including a `Crumb` object for the current item with an empty `URL`. 
 
 Each `Crumb` object contains the following properties:
 * `URL` - The the URL of the ancestor
