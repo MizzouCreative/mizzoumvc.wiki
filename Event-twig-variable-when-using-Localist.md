@@ -1,4 +1,4 @@
-If you are using the CalendarTranslator to retrieve event items from Localist, the following are the properties that will be populated in the `Event` object in your twig view. Most of these match up exactly with the return format from the Localist API: https://developer.localist.com/doc/api#event-json
+If you are using the [CalendarTranslator](https://github.com/MizzouCreative/mizzoumvc/blob/master/helpers/calendar/Mizzou/CalendarTranslator/AbstractTranslator.php) to retrieve event items from Localist, the following are the properties that will be populated in the `Event` object in your twig view. Most of these match up exactly with the return format from the Localist API: https://developer.localist.com/doc/api#event-json
 
 * Id
 * Title
