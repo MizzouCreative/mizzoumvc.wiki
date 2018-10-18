@@ -26,5 +26,11 @@ Each `Crumb` object contains the following properties:
 {% endif %}
 ```
 
+| dd | ddd |     |   |   |
+|----|-----|-----|---|---|
+|    |     | ddd |   |   |
+|    |     |     |   |   |
+|    |     |     |   |   |
+
 ## Additional Information
 If the theme settings `home_text` and `home_url` are set, those will be used for the furthest ancestor. Otherwise, the defaults of "Home" and a relative link to root (/) are used. If the theme setting `inject_post_home` is set, then the settings `inject_post_home_text` and `inject_post_home_url` will be used to create an additional ancestor between "home" and the true ancestors.
